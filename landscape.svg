@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 220" preserveAspectRatio="none" aria-hidden="true">
+<circle cx="434" cy="85" r="72" fill="#fff" opacity=".08"/>
+<circle cx="434" cy="85" r="56" fill="#fff" opacity=".13"/>
+<circle cx="434" cy="85" r="40" fill="#ffe3b8"/>
+<path fill="#c3afff" d="M170 220L290 150L320 155L385 101L408 120L477 81L540 117V220Z"/>
+<path fill="#9980ef" d="M120 220L272 176L358 131L396 150L540 95V220Z"/>
+<path fill="#7152d0" d="M0 185Q127 208 245 178T411 168L540 121V220H0Z"/>
+<path fill="#5334b3" d="M0 220V205Q102 177 246 199T540 148V220Z"/>
+<path fill="#352580" d="M298 220Q405 208 540 160V220Z"/>
+<g fill="#352580">
+<path transform="translate(505 103) scale(1)" d="M0 0L-17 40H-10L-24 63H-17L-30 87H30L17 63H24L10 40H17Z"/>
+<path transform="translate(465 135) scale(0.78)" d="M0 0L-17 40H-10L-24 63H-17L-30 87H30L17 63H24L10 40H17Z"/>
+<path transform="translate(426 160) scale(0.58)" d="M0 0L-17 40H-10L-24 63H-17L-30 87H30L17 63H24L10 40H17Z"/>
+<path transform="translate(535 125) scale(0.8)" d="M0 0L-17 40H-10L-24 63H-17L-30 87H30L17 63H24L10 40H17Z"/>
+</g>
+<path d="M339 74q7 -2 11 5q1 -7 9 -9M367 48q6 0 9 5q1 -6 8 -7" fill="none" stroke="#f4edff" stroke-width="2" stroke-linecap="round"/>
+</svg>
