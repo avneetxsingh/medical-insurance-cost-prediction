@@ -11,7 +11,7 @@ header[data-testid="stHeader"] {display:none}
 .st-key-profile {gap:19px}
 .st-key-profile h2,.comparison h2 {font-size:21px;letter-spacing:-.55px;padding:0}
 .st-key-profile .stButton button {background:#f3efff;border:0;color:#6036ca}
-.st-key-profile button p,.st-key-nav button p {font-size:14px;font-weight:600}
+.st-key-profile button p {font-size:14px;font-weight:600}
 .st-key-profile label p {font-weight:600;font-size:14px}
 .st-key-profile [data-baseweb="select"]>div,.st-key-profile [data-baseweb="input"],.st-key-profile [data-testid="stNumberInputContainer"],.st-key-profile [data-testid="stButtonGroup"] button {min-height:44px}
 .live {font-size:13px;padding-top:15px;border-top:1px solid #ededf5}
@@ -32,10 +32,16 @@ header[data-testid="stHeader"] {display:none}
 @media(max-width:740px){
 .stMainBlockContainer {padding:1rem}
 .st-key-profile,.comparison,.result {padding:20px}
-.st-key-nav [data-testid="stHorizontalBlock"],.st-key-profile [data-testid="stHorizontalBlock"] {flex-wrap:nowrap}
-.st-key-nav [data-testid="stColumn"],.st-key-profile [data-testid="stColumn"] {min-width:0;flex:1}
+.st-key-profile [data-testid="stHorizontalBlock"] {flex-wrap:nowrap}
+.st-key-profile [data-testid="stColumn"] {min-width:0;flex:1}
 .hero {height:180px}
 .hero img {width:115%}
+}
+
+@media(max-width:480px){
+.st-key-height_feet [data-testid="stNumberInputContainer"] button,
+.st-key-height_inches [data-testid="stNumberInputContainer"] button,
+.st-key-weight_lb [data-testid="stNumberInputContainer"] button {display:none}
 }
 
 .intro h1,.comparison h2 {margin:0}

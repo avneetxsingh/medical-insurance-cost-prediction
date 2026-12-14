@@ -38,7 +38,7 @@ I changed both features together, so this comparison can't isolate how much each
 
 ![Streamlit estimator with profile inputs and a comparison against the dataset median and mean](docs/app.png)
 
-The app uses the fitted pipeline. Try changing smoking status at two different BMI values and watch how the gap between estimates changes. The comparison bars use the full dataset for context.
+Enter your height and weight in US or metric units. The app calculates BMI before passing your profile to the fitted pipeline. Try changing smoking status at two different weights to see how the gap between estimates changes. The comparison bars use the full dataset for context.
 
 These estimates describe patterns in this sample. They aren't insurance quotes or evidence of what would happen to an individual's costs after a lifestyle change.
 
