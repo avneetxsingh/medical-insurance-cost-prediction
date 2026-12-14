@@ -56,3 +56,7 @@ The training script reads `data/insurance 3.csv` if present. Otherwise it loads 
 
 Run `python -m unittest discover -s tests` to check the engineered features, test scores and two example predictions. To run the notebook in a local Jupyter environment, install `requirements-notebook.txt`. The notebook also works with an uploaded `insurance 3.csv` in Colab.
 
+### Run on Streamlit Community Cloud
+
+Deploy `app.py` from the `main` branch with Python 3.13. On the first run of a server process, the app trains the model from the pinned public CSV if a saved model is unavailable. It keeps the fitted pipeline in memory for subsequent predictions.
+

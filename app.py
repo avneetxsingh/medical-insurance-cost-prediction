@@ -1,11 +1,15 @@
 from base64 import b64encode
+import logging
 from pathlib import Path
 
 import joblib
 import pandas as pd
 import streamlit as st
 
+from train_model import train
+
 ROOT = Path(__file__).resolve().parent
+LOGGER = logging.getLogger(__name__)
 US_UNITS = "US (ft, lb)"
 METRIC_UNITS = "Metric (cm, kg)"
 CM_PER_INCH = 2.54
@@ -17,15 +21,20 @@ st.html(ROOT / "style.css")
 
 
 @st.cache_resource
-def load_model(path, modified):
-    return joblib.load(path)
+def load_model(path, modified_at):
+    if modified_at is not None:
+        return joblib.load(path)
+    return train()
 
 
 path = ROOT / "models" / "enhanced.joblib"
-if not path.exists():
-    st.error("Run python train_model.py in the project folder to generate the model.")
+try:
+    modified_at = path.stat().st_mtime_ns if path.exists() else None
+    model, stats = load_model(path, modified_at)
+except OSError:
+    LOGGER.exception("Could not load the estimator")
+    st.error("The estimator is temporarily unavailable. Refresh the page to try again.")
     st.stop()
-model, stats = load_model(path, path.stat().st_mtime_ns)
 
 
 def illustration(name):
